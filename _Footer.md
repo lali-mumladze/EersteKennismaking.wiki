@@ -1,1 +1,1 @@
-Howest Graduaat Programmeren
+© Howest Graduaat Programmeren
