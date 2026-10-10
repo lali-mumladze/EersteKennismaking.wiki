@@ -1,6 +1,0 @@
-* [[🏠 Home]]
-* [[👤 Developers]]
-
-*** 
-
-* [[📜 License]]
