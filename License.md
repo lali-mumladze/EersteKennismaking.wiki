@@ -1,0 +1,1 @@
+[[License|https://www.howest.be/nl/privacy-and-copyrights]]
