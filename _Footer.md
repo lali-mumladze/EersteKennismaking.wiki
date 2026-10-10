@@ -1,1 +1,1 @@
- [© Howest Graduaat Programmeren]([License]|https://www.howest.be/nl/privacy-and-copyrights)
+ [© Howest Graduaat Programmeren]([License]|https://www.howest.be/nl/privacy-and-copyrights).
